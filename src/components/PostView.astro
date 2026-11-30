@@ -133,6 +133,17 @@ const hero = post.data.images.find((image) => image.path === post.data.heroImage
     <div class="prose">
       <Content components={{ Shot, Marker, Arrow, HighlightBox, Callout, AdSlot, Term }} />
     </div>
+    <section class="sources">
+      <h2>출처와 확인일</h2>
+      <ul>
+        {post.data.sources.map((source) => (
+          <li>
+            <a href={source.url} rel="noopener noreferrer">{source.title}</a>
+            <span> · 확인 {source.checked_at}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
     <section class="related">
       <h2>관련 글</h2>
       {related.length === 0 ? <p>같은 주제의 발행 글이 아직 없습니다.</p> : (
