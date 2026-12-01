@@ -1,0 +1,49 @@
+facts:
+  - id: F1
+    value: "농촌진흥청 농사로, 팔레놉시스 농작업 정보 (생장기 물주기는 식재 표면 1~2cm가 마른 경우, 꽃눈분화기 18~23℃·표면이 마르면 물, 개화기 밤 15~18℃·낮 20~25℃·창가, 겨울 15℃ 이하 잎·꽃 저온피해 우려, 15℃ 이상일 때 표면이 마르면 물, 10℃ 내외 차가운 물은 뿌리 손상, 낮은 온도 과다 물주기는 뿌리 썩음, 분갈이는 생장기 시작 때, 저온피해 증상 꽃에 검은 반점)"
+    source: "https://www.nongsaro.go.kr/portal/ps/psb/psbl/workScheduleDtl.ps?cntntsNo=30694&menuId=PS00087&sKidofcomdtySeCode=FL"
+    checkedAt: "2026-12-01"
+  - id: F2
+    value: "농촌진흥청 농사로 실내정원용 식물, 팔레놉시스(호접란) (생육적온 21~25℃, 겨울 최저 13℃ 이상, 습도 40~70%, 겨울 물주기는 화분 흙 대부분 말랐을 때 충분히, 봄~가을은 표면이 말랐을 때 충분히, 실내공기 너무 건조하면 깍지벌레·응애)"
+    source: "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=13245&menuId=PS00376&totalSearchYn=Y"
+    checkedAt: "2026-12-01"
+  - id: F3
+    value: "농사로 농(農)영상, 행운과 사랑을 불러오는 팔레놉시스(호접란) 키워봐요 (국립원예특작과학원 2019: 직사광선 없는 방 그늘, 겨울 최저 15℃ 이상·여름 30℃ 이내, 식재 표면이 마른 것처럼 보이면 흠뻑, 보통 주 1~2회지만 환경에 따라 다름, 습도 60~80%, 20℃ 내외에서 꽃 오래 감상, 꽃 진 뒤 기부 1~2cm 위 절단, 생장기간 뒤 창가 17~23℃ 3~4개월이면 재개화)"
+    source: "https://www.nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?menuId=PS65512&mvpNo=1445"
+    checkedAt: "2026-12-01"
+  - id: F4
+    value: "RHS, How to grow Phalaenopsis (moth orchids) (겨울엔 밝은 동·서향 창가, 낮 19~30℃·밤 16~19℃, 히터·외풍 피하기, 생장기 주 1회·겨울엔 약간 줄이기, 완전히 말리지도 물에 잠기지도 않게, 미지근한 물, 잎·크라운에 물 튀지 않게, 겨울 비료는 거의 안 줌, 분갈이는 뿌리 끝이 초록일 때·2년마다, 투명 화분·바크 난 전용 배지, 일반 상토 금지, 큰 화분 피하기, 건강한 뿌리는 통통하고 은백색·젖으면 초록)"
+    source: "https://www.rhs.org.uk/plants/phalaenopsis/growing-guide"
+    checkedAt: "2026-12-01"
+  - id: F5
+    value: "RHS, Phalaenopsis (moth orchid) windowsill trial results (겨울밤 커튼 바깥에 두지 말 것, 10~12℃까지 견디지만 15℃가 더 좋음, 11월 중순~말 빛이 줄면 물 줄이기)"
+    source: "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/phalaenopsis"
+    checkedAt: "2026-12-01"
+  - id: F6
+    value: "University of Maryland Extension, Care of Phalaenopsis Orchids (Moth Orchids) (싱크대에서 미지근한 물로 10분간 3~4번 적시고 완전히 물 빼기, 공기뿌리가 은빛·흰색에서 연초록으로 바뀌면 충분, 보통 주 1회 이하, 분무는 수분 부족, 자갈 물받침, 낮은 습도·물 부족이면 잎 주름, 헛비늘줄기 없음, 지지대·클립, 겨울 비료 생략, 빛 부족이 재개화 실패의 가장 흔한 원인, 두 번째 마디 위 약 ½인치(약 1.3cm) 절단, 마른 꽃대는 밑동, 1~2년마다 배지 교체, 새 생장 시작 때 분갈이, 공기뿌리 자르지 않기)"
+    source: "https://www.extension.umd.edu/resource/care-phalaenopsis-orchids-moth-orchids"
+    checkedAt: "2026-12-01"
+  - id: F7
+    value: "NYBG Mertz Library, Once a Phalaenopsis completes blooming, do I cut the stalk? (두 번째 마디 바로 위 절단 시 8~12주 뒤 새 꽃대 개화 가능, 다음 해 꽃을 위해 한여름까지 밑동까지 자르기)"
+    source: "https://libanswers.nybg.org/faq/222508"
+    checkedAt: "2026-12-01"
+  - id: F8
+    value: "Chicago Botanic Garden, Phalaenopsis Care After Bloom (작은 포기는 꽃대를 밑동에서, 큰 포기는 가장 아래 마디 위, 갈색으로 변한 꽃대는 밑동에서)"
+    source: "https://www.chicagobotanic.org/plant-information/phalaenopsis-care-after-bloom"
+    checkedAt: "2026-12-01"
+  - id: F9
+    value: "American Orchid Society, Growing Phalaenopsis. What Can Go Wrong? (Orchids 2025년 6월호: 크라운에 고인 물은 세균 증식으로 생장점 부패, 기울여 물 빼기, 서늘한 계절 늦은 물주기는 부종·이른 시간에 물주기, 과습·배지 분해로 뿌리 썩음, 뿌리 썩으면 잎 얇고 처짐)"
+    source: "https://www.aos.org/orchids/articles/growing-phalaenopsis.-what-can-go-wrong"
+    checkedAt: "2026-12-01"
+  - id: F10
+    value: "Missouri Botanical Garden, Phalaenopsis visual guide (바크가 물을 덜 머금으므로 수태는 바크보다 덜 자주 물주기, 수태는 윗부분이 마르면, 얼음으로 물주지 말 것·찬 온도에 뿌리 죽음, 아침 물주기)"
+    source: "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/phalaenopsis"
+    checkedAt: "2026-12-01"
+  - id: F11
+    value: "Ask Extension #892783 (University of Maryland Extension HGIC 답변: 바크는 수태보다 물을 더 자주, 수태는 꽤 바삭하게 마른 뒤, 얼음은 물주기로 부적절, 크라운 물기 닦기)"
+    source: "https://ask.extension.org/kb/faq.php?id=892783"
+    checkedAt: "2026-12-01"
+  - id: F12
+    value: "농촌진흥청 국립원예특작과학원, 오늘의 꽃 꽃말사전 (12월 16일 팔레놉시스(호접란), 꽃말 당신을 사랑합니다)"
+    source: "https://www.nihhs.go.kr/usr/persnal/Flower_library.do?pageIndex=2"
+    checkedAt: "2026-12-01"
