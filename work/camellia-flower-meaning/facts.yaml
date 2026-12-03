@@ -1,0 +1,52 @@
+facts:
+  - id: F1
+    value: "농촌진흥청 국립원예특작과학원, 오늘의 꽃 꽃말사전 34쪽 (2월 3일 동백나무, 꽃말 겸손한 아름다움, 자랑)"
+    note: "꽃말은 자료마다 다름. 이 글은 공공기관 자료만 사용, 색깔별 꽃말은 공공기관 자료에서 확인 못 해 쓰지 않음"
+    source: "https://www.nihhs.go.kr/usr/persnal/Flower_library.do?pageIndex=34"
+    checkedAt: "2026-12-03"
+  - id: F2
+    value: "농촌진흥청 국립원예특작과학원, 오늘의 꽃 꽃말사전 2쪽 (12월 20일 애기동백, 꽃말 자랑, 겸손한 아름다움)"
+    source: "https://www.nihhs.go.kr/usr/persnal/Flower_library.do?pageIndex=2"
+    checkedAt: "2026-12-03"
+  - id: F3
+    value: "농산물유통정보(KAMIS) 통합자료실, 2015년 1월의 꽃 '동백'...꽃말은 '희망' (2015-01-06, 농림축산식품부·농촌진흥청 1월의 꽃 추천, 새해 가장 먼저 보는 꽃이라 희망, '그 누구보다도 당신을 사랑합니다' 진실한 사랑, 엄동설한에 핀다 하여 청렴과 절조)"
+    source: "https://www.kamis.or.kr/customer/inform/commonsense/eat.do?action=detail&brdctsno=422699&brdno=24&pagenum=57&search_keyword=&search_option="
+    checkedAt: "2026-12-03"
+  - id: F4
+    value: "국립수목원 웹진 152호(2023), 한국의 식물 깊이 알기: 정열과 비극의 주인공, 샤넬의 꽃, 봄에 피는 겨울꽃 (동백나무는 대개 11월부터 이듬해 4월 말까지 피고 보통 3월 절정, 이름과 달리 봄에 더 많이 피는 봄에 피는 겨울꽃, 새가 꽃가루받이하는 조매화)"
+    note: "명소별 개화는 지역·품종·날씨에 따라 다름"
+    source: "https://www.forest.go.kr/kna/webzine/2023/vol_152/s3.html"
+    checkedAt: "2026-12-03"
+  - id: F5
+    value: "농촌진흥청 농사로 실내정원용 식물, 동백 (꽃피는 계절 봄·겨울, 꽃 12~4월, 광요구도 높은 광도 1,500~10,000 Lux, 배치 거실 창측·발코니 내측·발코니 창측, 생육적온 16~20℃, 겨울최저온도 0℃ 이하, 습도 40~70%, 물주기 봄~가을 토양 표면이 말랐을 때·겨울 화분 흙 대부분 말랐을 때 충분히, 성장기 산성비료 2주에 1번, 병충해 응애·깍지벌레, 겨울철 바람 탈수피해 주의, 지나친 가지치기 피함, 독성 없음)"
+    source: "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14663&menuId=PS00376&totalSearchYn=Y"
+    checkedAt: "2026-12-03"
+  - id: F6
+    value: "RHS, How to grow camellias (Camellia sasanqua는 가을~겨울, C. japonica·C. × williamsii는 늦겨울~이른 봄 개화, 산성 흙, 여름에 다음 해 꽃눈을 만들므로 여름에 흙을 말리지 않기, 비료는 봄에·과다하거나 늦은 비료는 봉오리 떨어짐·7월 말 이후 금지, 시든 꽃 따기는 포기를 깔끔하게, 정기 가지치기 불필요·꽃 진 뒤 다듬기, 강전정 후 몇 해 꽃 적음)"
+    source: "https://www.rhs.org.uk/plants/camellia/growing-guide"
+    checkedAt: "2026-12-03"
+  - id: F7
+    value: "RHS, Camellia problems: frequently asked questions (봄 개화 동백의 꽃눈은 전해 늦여름부터 발달, 늦여름·이른 봄의 마른 흙이 봉오리 떨어짐 원인, 과다·늦은 비료, 겨울 저온에 봉오리 갈변·낙하, 서리 뒤 아침 직사광에 꽃 갈변, 화분 뿌리는 강추위에 상할 수 있어 에어캡으로 감싸기, 과습 뿌리 썩음, 안쪽 오래된 잎 노랗게 지는 것은 정상, 잎맥 사이 황화는 알칼리 흙 영양 결핍, 깍지벌레 분비물에 그을음병)"
+    source: "https://www.rhs.org.uk/plants/camellia/frequently-asked-questions"
+    checkedAt: "2026-12-03"
+  - id: F8
+    value: "RHS, Growing plants in containers (배수 구멍 필수, 겨울에 과습은 뿌리 썩음, 화분이 물에 잠겨 있지 않게 받침 치우기)"
+    source: "https://www.rhs.org.uk/container-gardening/growing-plants-in-containers"
+    checkedAt: "2026-12-03"
+  - id: F9
+    value: "Clemson University HGIC, Camellia Diseases and Insect Pests (Bud Drop on Camellia 원인: 큰 온도 변동, 불규칙한 수분(과습·건조), 동결, 가을·봄 고온, 배수 불량, 영양 결핍, 꽃눈 응애, 품종 민감성, 부적절한 위치 / 증상: 봉오리 낙하, 봉오리 끝 갈변, 더딘 발달, 늦게 피거나 안 핌)"
+    note: "글의 확인 순서 번호 1~5는 글 구성용 번호"
+    source: "https://hgic.clemson.edu/factsheet/camellia-diseases-insect-pests/"
+    checkedAt: "2026-12-03"
+  - id: F10
+    value: "ASPCA, Toxic and Non-toxic Plants: Camellia (Camellia japonica, 개·고양이·말에게 무독성)"
+    source: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/camellia"
+    checkedAt: "2026-12-03"
+  - id: F11
+    value: "세계일보 2026-11-02, 300년된 제주 동백숲의 비밀 (국립수목원 국가생물종지식정보시스템 인용: 애기동백 Camellia sasanqua 꽃은 11월부터 이듬해 1월, 국립수목원 동백꽃 11월~4월 말·보통 3월 절정)"
+    source: "https://www.segye.com/newsView/20261102510192"
+    checkedAt: "2026-12-03"
+  - id: F12
+    value: "세계일보 2026-10-28, 한라산 동백 씨앗 564그루 동백숲 (동백나무 꽃은 시들지 않은 꽃송이째 떨어짐, 애기동백은 늦가을~초겨울 개화)"
+    source: "https://www.segye.com/newsView/20261028506699"
+    checkedAt: "2026-12-03"
