@@ -1,0 +1,37 @@
+facts:
+  - id: F1
+    value: "농촌진흥청 그린매거진 2020년 12월, 겨울철에도 싱그러운 관엽식물의 안전한 겨울나기 (국립원예특작과학원 화훼과: 0℃ 이하 가능 아이비·팔손이·금식나무·백량금·엽란, 최저 10℃ 이상 유지 고무나무·테이블야자 등 대부분 관엽식물, 최저 15℃ 이상 유지 디펜바키아·아글라오네마·알로카시아·아펠란드라 / 최저 10℃ 이상 식물은 베란다에 두지 말고 실내로, 저녁엔 안쪽으로 이동, 물은 여름보다 적게·흙 표면 마를 때, 물뿌리개로 잎 마르지 않게, 온돌 열기로 뿌리 건조하니 선반 위)"
+    note: "세 유형 분류는 관엽식물 기준. 개별 식물(다육이 5℃, 몬스테라 13℃, 로즈마리 영하 5℃, 수국 영하 안 되게)은 기존 글 링크로 대신함"
+    source: "https://www.rda.go.kr/webzine/2020/12/sub2-4.html"
+    checkedAt: "2026-12-03"
+  - id: F2
+    value: "대한민국 정책브리핑 2020-11-18, 농촌진흥청 슬기로운 관엽식물 겨울 관리법 (같은 세 유형 분류, 최저 10℃ 이상 식물은 베란다가 아닌 실내, 저녁엔 창가에서 안쪽으로, 선반 위, 물은 여름보다 적게)"
+    source: "https://www.korea.kr/news/policyNewsView.do?newsId=148879917"
+    checkedAt: "2026-12-03"
+  - id: F3
+    value: "대한민국 정책브리핑 2022-12-09, 관엽식물 안전한 겨울나기 비법 (실내 습도 50~60%, 온·습도계, 부득이 베란다에 둘 때 밤엔 커튼으로 외풍 막고 화분을 비닐이나 신문지로 덮기, 선반 위, 겨울 키우기 좋은 식물 프리뮬러·시클라멘·포인세티아·다육식물·스투키, 사막 선인장·다육식물은 겨울에 흙 말리기, 물주기 횟수 서서히 줄이기)"
+    note: "정책브리핑 기자 정리 기사. 습도·덮개 내용은 이 자료 기준"
+    source: "https://www.korea.kr/news/policyNewsView.do?newsId=148909251"
+    checkedAt: "2026-12-03"
+  - id: F4
+    value: "농촌진흥청 그린매거진 2024년 1월, 이 온도·물·햇빛 '완벽' 실내식물 겨울나기 (국립원예특작과학원 도시농업과: 10℃ 이하면 살기 힘듦, 베란다·창가는 실외 저온 영향, 겨울엔 흙 속까지 말랐을 때 충분히, 분무, 노지 월동 식물도 화분은 지온 영향 못 받아 월동 어려움·늦가을~초겨울부터 거실로, 단기간 저온에도 잎 갈변·갈변 잎은 잘라냄, 환기 찬바람 주의, 김장 봉투 간이 온실·낮엔 열어 환기, 햇빛 필요·식물 생장등)"
+    source: "https://www.rda.go.kr/webzine/2024/01/sub3-5.html"
+    checkedAt: "2026-12-03"
+  - id: F5
+    value: "RHS, Containers: winter planting ideas (화분을 받침발이나 벽돌 위로 띄워 배수 돕고 얼어 깨짐 예방, 강추위엔 화분을 에어캡으로 감싸 뿌리 피해 줄이기, 겨울엔 비료 불필요, 온화한 날 흙이 금방 마를 수 있어 확인)"
+    note: "에어캡·받침발은 영국 기준 원칙을 일반 원칙으로 사용"
+    source: "https://www.rhs.org.uk/container-gardening/winter-selection"
+    checkedAt: "2026-12-03"
+  - id: F6
+    value: "RHS, Monthly gardening tips October: greenhouse, conservatory and houseplants (들일 때 응애·가루깍지벌레·깍지벌레 확인, 흙 해충 확인, 서늘한 때 흙이 늦게 마르니 아침에 물주기)"
+    source: "https://www.rhs.org.uk/advice/in-month/october/greenhouse,-conservatory-and-houseplants"
+    checkedAt: "2026-12-03"
+  - id: F7
+    value: "University of Illinois Extension, Tips for moving houseplants indoors and overwinter care (2022-09-09: 진딧물·가루이·가루깍지벌레·깍지벌레·응애 확인, 물줄기로 씻기·깍지벌레는 스펀지로 닦기, 흙은 물로 흘려보내기, 들인 뒤 3~4주 다른 식물과 격리, 물·비료 줄이기, 빛 감소로 잎 노래짐·낙엽 후 새잎, 가장 밝은 남·서향 창, 난방 통풍구 피하기)"
+    note: "3~4주 격리는 미국 대학 확장교육 권고(일반 원칙)"
+    source: "https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care"
+    checkedAt: "2026-12-03"
+  - id: F8
+    value: "University of Vermont Extension, Moving houseplants back indoors for winter (2022-09-26: 잎이 차가운 창유리에 닿지 않게, 난방기 가까이 두지 않기, 몇 주 격리)"
+    source: "https://www.uvm.edu/extension/news/moving-houseplants-back-indoors-winter"
+    checkedAt: "2026-12-03"
