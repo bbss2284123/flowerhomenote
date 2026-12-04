@@ -1,0 +1,51 @@
+facts:
+  - id: F1
+    value: "농촌진흥청 농사로 실내정원용 식물, 산세베리아 (잎보기식물·다육형·건조형, 관리수준 초보자, 생육적온 21~25℃, 겨울최저온도 13℃ 이상, 습도 40~70%, 비료 거의 요구하지 않음, 물주기 봄·여름·가을 토양 표면이 말랐을 때 충분히·겨울 화분 흙 대부분 말랐을 때 충분히, 낮은 광도~높은 광도 적응, 병충해 응애·깍지벌레·총채벌레·개각충, 개·고양이 섭취 시 구토·설사, 과습하지 않더라도 실내 온도 10℃ 이하면 썩는 원인)"
+    source: "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=19448&menuId=PS00376&totalSearchYn=Y"
+    checkedAt: "2026-12-04"
+  - id: F2
+    value: "농촌진흥청 농사로 실내정원용 식물, 산세베리아 '골든 하니' (겨울최저온도 13℃ 이상, 겨울 화분 흙 대부분 말랐을 때 충분히 관수, 겨울에 냉해를 입으면 아래쪽이 허물거리면서 썩어 관수를 너무 많이 한 것처럼 보임)"
+    note: "냉해가 과습처럼 보인다는 설명은 같은 농사로 산세베리아 품종 페이지 기준"
+    source: "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=19449&menuId=PS00376&totalSearchYn=Y"
+    checkedAt: "2026-12-04"
+  - id: F3
+    value: "농촌진흥청 농사로 실내식물 물관리 (산세베리아는 선인장·다육식물과 함께 화분 흙의 대부분이 말랐을 때 관수하는 그룹, 정해진 양으로 관수하고 겨울에는 물주기를 거의 하지 않는 것이 더 안전, 겨울철 저온기 과다 관수로 산세베리아가 모두 쓰러진 사례, 흙 수분 확인 후 관수)"
+    source: "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentMain.ps?menuId=PS04108"
+    checkedAt: "2026-12-04"
+  - id: F4
+    value: "농사로 농(農)영상, 국립원예특작과학원 실내식물 물주기 (손가락으로 흙 표면 1~2cm 깊이 확인, 선인장·다육식물은 화분 흙 대부분이 말랐을 때 정량, 겨울철 저온 환경에서는 물을 거의 주지 않음, 대표 식물 산세베리아·칼랑코에·호야, 겨울엔 성장이 거의 멈춰 물 횟수 감소, 줄 때는 흙 전체가 젖도록 듬뿍)"
+    note: "영상 자막(국립원예특작과학원 정순진 박사) 기준"
+    source: "https://www.nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?menuId=PS65512&mvpNo=683"
+    checkedAt: "2026-12-04"
+  - id: F5
+    value: "월간원예 2025-10-21, 한국수목원정원관리원 송주은 반려식물 이야기 스투키산세베리아 (정식 명칭 스투키산세베리아 Dracaena stuckyi, 산세베리아속은 드라세나속으로 재분류, 화원에서 실린드리카(앙골라산세베리아)를 스투키로 많이 판매, 양지·반양지, 18~24℃, 12℃ 이하 잎 손상 가능·겨울 베란다 배치 피하기, 속흙이 마른 뒤 화분 전체가 젖게, 분갈이 2~3년에 한 번 다육식물 전용토, 잎끝 손상되면 다시 자라지 않음, 미량 독성으로 아이·반려동물 섭취 주의)"
+    note: "스투키 개별 정보는 이 기고 기준. 시중 스투키 상당수가 실린드리카라는 점도 이 자료"
+    source: "https://www.hortitimes.com/news/articleView.html?idxno=33088"
+    checkedAt: "2026-12-04"
+  - id: F6
+    value: "대한민국 정책브리핑 2022-12-09, 관엽식물 안전한 겨울나기 비법 (겨울철 키우기 좋은 식물에 스투키 포함, 겨울엔 물 주기 횟수를 서서히 줄이고 추위에 약한 것일수록 저온 실내에서 물주기를 줄여 반휴면, 사막 선인장과 다육식물은 겨울에 흙을 말리는 것이 생장에 이로움)"
+    source: "https://www.korea.kr/news/policyNewsView.do?newsId=148909251"
+    checkedAt: "2026-12-04"
+  - id: F7
+    value: "RHS, How to grow sansevierias (15~24℃, 찬 외풍과 라디에이터 피하기, 과습이 건강 악화의 흔한 원인, 손가락으로 흙이 마른 뒤에만, 로제트 가운데를 피해 흙 위로 물주기, 받침·겉화분 물 비우기, 겨울엔 잎에 저장한 물을 써서 따뜻한 곳이 아니면 물이 거의 필요 없음, 물 줄 때마다 화분 4분의 1 돌리기, 낮은 습도 선호·분무 금지·습한 욕실 피하기, 조금만 큰 배수 좋은 화분과 선인장용 흙, 식물 전체가 기울면 뿌리 썩음 의심, 독성)"
+    source: "https://www.rhs.org.uk/plants/sansevieria/growing-guide"
+    checkedAt: "2026-12-04"
+  - id: F8
+    value: "NC State Extension Gardener Plant Toolbox, Dracaena trifasciata (예전 Sansevieria trifasciata, 배수 좋은 흙과 신중한 물주기, 과습 시 뿌리 썩음, 봄~가을은 물주기 사이 흙 말리기, 겨울에는 1~2개월에 한 번만 물주기, 약 10℃(50℉) 서늘함 견딤, 가루깍지벌레·응애 확인)"
+    note: "1~2개월 간격은 미국 대학 확장교육의 대략 기준. 본문에서 흙 상태 우선으로 안내"
+    source: "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/"
+    checkedAt: "2026-12-04"
+  - id: F9
+    value: "Iowa State University Extension and Outreach, Yard and Garden: Caring for Sansevieria (선인장용 흙이나 펄라이트 섞은 흙, 흙이 완전히 마른 뒤에만 물주기, 과습이 가장 빠른 고사 원인, 계속 젖어 있으면 뿌리 썩음으로 잎이 노래지고 주저앉음, 잎을 7~10cm로 잘라 펄라이트 등에 꽂으면 약 두 달 뒤 새 뿌리와 새순)"
+    note: "잎꽂이 길이·기간은 미국 대학 확장교육 기준(발근 촉진제 언급은 본문에서 생략)"
+    source: "https://www.extension.iastate.edu/news/yard-and-garden-caring-sansevieria"
+    checkedAt: "2026-12-04"
+  - id: F10
+    value: "NYBG Mertz Library Plant Information, If my snake plant has root rot, can it be saved? (과습·겨울에 물 줄이지 않음·너무 큰 화분·막힌 배수구가 흔한 원인, 땅 위 밑동까지 물렁하고 냄새나면 회복 어려움, 꺼내서 미지근한 물로 흙 제거, 미끈·물렁·냄새나는 뿌리는 소독한 칼로 잘라냄, 깨끗한 꼭 맞는 화분과 새 다육식물용 흙에 다시 심기, 뿌리 대부분이 상했으면 회복 어려움)"
+    note: "자른 면 말리기 하루 이틀은 다육식물 일반 관행으로 본문에 출처 없이 씀"
+    source: "https://libanswers.nybg.org/faq/396986"
+    checkedAt: "2026-12-04"
+  - id: F11
+    value: "ASPCA Animal Poison Control, Mother-in-Law's Tongue (Sansevieria trifasciata, 개·고양이에게 독성, 사포닌, 메스꺼움·구토·설사)"
+    source: "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/mother-laws-tongue"
+    checkedAt: "2026-12-04"
