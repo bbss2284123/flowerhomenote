@@ -1,0 +1,47 @@
+facts:
+  - id: F1
+    value: "한국소비자원(소비자24) 2025-12-09, 구스(거위)다운 패딩, 일부 제품은 덕(오리) 다운으로 확인돼 (다운의 복원력은 충전성, 일정 중량의 다운이 차지하는 높이(mm)로 나타내며 높을수록 복원력이 좋아 포근하고 보온성 우수)"
+    note: "충전성=복원력 정의"
+    source: "https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/80/selectInfoCmprDetail.do?infoId=A1081251"
+    checkedAt: "2026-12-04"
+  - id: F2
+    value: "한국소비자원 2025-12-09 보도자료 붙임3, 구스 다운 패딩 선택 및 관리 가이드 (취급주의 표시대로 세탁, 세탁 후 뭉친 우모는 가볍게 두드려 펴기, 다운 제품은 통풍이 잘되고 습도가 낮은 곳에 보관, 작게 접어 두거나 비닐·압축팩처럼 통풍이 되지 않는 곳에 보관하면 복원력과 보온성이 떨어질 수 있음)"
+    note: "보관 핵심 근거(작게 접기·비닐·압축팩 주의)"
+    source: "https://www.consumer.go.kr/user/ftc/consumer/scCmmUtil/80/userFileInfoDownload.do?fileDetailSn=03&fileGroupNo=000224848&funcType=colctInfoFunction"
+    checkedAt: "2026-12-04"
+  - id: F3
+    value: "한국소비자원 스마트컨슈머, 롱패딩 시험·평가 결과와 세탁·보관 안내 (보관 시 그늘에서 완전히 건조시킨 후 통풍이 잘 되는 곳에 눌리지 않도록 보관, 뭉친 우모 가볍게 두드려 펴기)"
+    source: "https://www.kca.go.kr/smartconsumer/sub.do?menukey=7714&mode=view&no=1002872348"
+    checkedAt: "2026-12-04"
+  - id: F4
+    value: "한국소비자원 피해예방주의보 2014-04-14, 세탁소에 맡긴 후 손상되고 분실 잦아 (드라이클리닝 세탁물을 장기 보관할 경우 비닐커버를 벗긴 후 수분이나 휘발성 성분이 제거된 상태에서 보관)"
+    source: "https://www.kca.go.kr/home/sub.do?menukey=4005&mode=view&no=1001519310"
+    checkedAt: "2026-12-04"
+  - id: F5
+    value: "서울특별시 보건환경연구원, 드라이클리닝으로 발생한 실내공기 오염 물질을 줄이는 보관법 (비닐 커버 제거 후 휘발성유기화합물 1일 67.1%, 3일 96.5%, 7일 99.3% 감소, 비닐 씌운 채 옷장 보관 시 오래 잔류, 비닐 제거 후 발코니 등 분리된 곳에서 3일 이상 자연 환기 후 옷장 보관)"
+    source: "https://sihe.seoul.go.kr/archives/257894"
+    checkedAt: "2026-12-04"
+  - id: F6
+    value: "하남시 소식지 청정하남 2021-01-26, 똑 부러지는 겨울의류 관리법 (패딩은 옷걸이에 걸면 충전재가 아래로 쏠리므로 접어서 보관, 롱패딩은 신문지를 사이에 넣고 접어 통풍 잘 되는 곳에 보관하면 습기 제거·방충, 충전재 변형 방지)"
+    note: "접어서 보관 권고. 해외 제조사의 걸기 권고와 함께 두 방법으로 소개"
+    source: "https://www.hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=4348&nttNo=928"
+    checkedAt: "2026-12-04"
+  - id: F7
+    value: "파타고니아 일본, 製品のお手入れ方法 (장기 보관 전 세탁 후 충분히 건조, 땀·피지·로션이 묻은 채·습한 곳 장기 보관은 기능에 악영향, 직사광선·차 안 등 고온·젖은 곳·습한 곳 보관 금지, 방충제 등 약품은 제품에 직접 닿지 않게, 다운·합성솜 하이로프트 제품은 장기 보관 시 스터프색에 넣지 않기·스터프색은 일시 수납용)"
+    note: "일본어 원문, 다운·화섬솜 공통"
+    source: "https://www.patagonia.jp/product-care.html"
+    checkedAt: "2026-12-04"
+  - id: F8
+    value: "Haglöfs, Take care of your insulation (서늘하고 건조하며 직사광선 없는 곳, 느슨한 면 보관 가방 또는 걸어서 보관, 스터프색에 압축한 채 장기 보관하면 로프트와 보온 효율 저하, 완전히 마른 뒤 보관, 겉은 말라 보여도 속에 습기 남을 수 있음, 건조하고 환기되는 곳에 걸어 두면 산뜻함과 로프트 유지)"
+    source: "https://www.haglofs.com/en/care-and-repair/insulation"
+    checkedAt: "2026-12-04"
+  - id: F9
+    value: "REI Expert Advice, How to Wash Your Down Jacket (보관은 꽉 끼는 스터프색이 아닌 옷걸이에, 계속 눌린 다운은 시간이 지나며 원래대로 부풀기 어려워짐)"
+    note: "미국 아웃도어 매장 안내(일반 원칙)"
+    source: "https://www.rei.com/learn/expert-advice/how-to-wash-down-jacket.html"
+    checkedAt: "2026-12-04"
+  - id: F10
+    value: "Feathered Friends, Down Care Guide (다운은 압축되지 않은 상태로 보관해야 오래감, 재킷은 옷걸이에·자주 여닫아 공기가 통하는 옷장, 압축 주머니에 필요 이상 오래 두지 않기, 젖은 채·습한 곳 보관 금지)"
+    note: "WebSearch로 확인(직접 fetch는 403)"
+    source: "https://featheredfriends.com/blogs/feathered-friends-blog/down-care-guide"
+    checkedAt: "2026-12-04"
