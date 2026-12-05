@@ -1,0 +1,37 @@
+facts:
+  - id: F1
+    value: "농림축산식품부 보도자료, 찬 바람 속에서도 따뜻한 마음으로 반려동물과 겨울 동행 (2026-11-26. 겨울엔 실내 생활이 길어져 온도와 습도 관리가 중요, 단모종·노령동물은 체온을 잃기 쉬워 담요 등으로 따뜻하게, 난방기구 사용 증가로 감전·화상 주의, 전선은 정리하거나 덮개, 전기장판에 오래 닿으면 저온화상, 실외 동물 보온 쉼터. 실내 온도·습도의 숫자 범위는 제시하지 않음)"
+    note: "실내 온도·습도 숫자 범위는 이 자료에 없음. 본문에서 숫자 범위를 제시하지 않음"
+    source: "https://www.mafra.go.kr/home/5109/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaG9tZSUyRjc5MiUyRjU4MjM4NSUyRmFydGNsVmlldy5kbyUzRg%3D%3D"
+    checkedAt: "2026-12-05"
+  - id: F2
+    value: "농림축산식품부 보도자료, 반려동물과 함께 따뜻한 겨울나기 (2025-11-27. 노령동물 체온 조절 능력 저하, 한파특보 시 실외 동물 보온 대책은 동물보호법상 보호자 의무)"
+    source: "https://www.mafra.go.kr/bbs/home/792/592214/download.do"
+    checkedAt: "2026-12-05"
+  - id: F3
+    value: "International Cat Care, Hazardous weather and your cat (조금 더우면 타일 바닥·욕조 같은 시원한 곳으로 이동, 물을 하루 여러 번 갈고 급수기·여러 곳의 물그릇으로 마시도록 도움, 따뜻한 엔진·바퀴 사이에 숨으니 시동 전 보닛 두드리고 바퀴 사이 확인, 라디에이터·벽난로·난로·히터에서 화상 예방, 활동 적고 근육·체중 줄었거나 체온 유지 어려운 노묘·아픈 고양이는 찬 바람 없는 따뜻한 쉼터 여러 곳, 밖에서 자는 고양이는 방수·튼튼한 쉼터와 외풍 없는 따뜻한 잠자리)"
+    source: "https://icatcare.org/articles/hazardous-weather-and-your-cat"
+    checkedAt: "2026-12-05"
+  - id: F4
+    value: "International Cat Care, Top tips for keeping your cat warm and comfortable during colder months (Katzenworld 게재. 즐겨 쓰는 침대·의자·소파에 빨 수 있는 따뜻한 담요, 햇빛 드는 곳·따뜻한 곳 근처에 담요, 라디에이터 해먹은 화상 막게 낮은 설정, 잠자리는 바닥보다 높게·외풍 피해서, 이글루형 덮개 침대로 온기 유지, 노묘에게는 경사로·계단·발판)"
+    note: "International Cat Care가 작성해 Katzenworld에 게재한 글"
+    source: "https://katzenworld.co.uk/?p=89806"
+    checkedAt: "2026-12-05"
+  - id: F5
+    value: "연합뉴스 2025-01-06, 인천소방본부: 집주인 외출한 오피스텔 전기레인지서 불…범인은 '고양이' (2020~2024년 5년간 인천 반려묘 원인 화재 27건·재산피해 3천500만원, 고양이가 터치식 전기레인지 버튼을 눌러 위 종이상자에 착화, 외출 시 전기레인지·전기난로 작동 버튼에 덮개)"
+    note: "인천소방본부 집계를 보도한 기사"
+    source: "https://www.yna.co.kr/view/AKR20250106046100065"
+    checkedAt: "2026-12-05"
+  - id: F6
+    value: "FPN 소방방재신문 2025-12-29, 송도소방서 반려동물 화재 예방 안전수칙 (전열기구 전원버튼이 반려동물 발에도 반응, 전선 물어뜯어 합선·단선, 털·배설물이 콘센트에 유입돼 누전, 사용 후 전원 차단·덮개, 가연물 제거, 멀티탭·콘센트 주기적 청소, 주택용 소방시설)"
+    source: "https://www.fpn119.co.kr/244558"
+    checkedAt: "2026-12-05"
+  - id: F7
+    value: "FPN 소방방재신문 2025-12-09, 검단소방서 전기레인지 화재 예방 안전수칙 (반려동물이 전원 버튼을 밟거나 코드를 물어뜯어 화재, 외출 시 전원 끄기, 오작동 방지 덮개·잠금 기능, 주변 가연물 제거)"
+    source: "https://www.fpn119.co.kr/243819"
+    checkedAt: "2026-12-05"
+  - id: F8
+    value: "The Veterinary Nurse, Moisture matters: a focus on feline hydration (물그릇은 고양이가 있는 곳곳·여러 높이에, 고양이 수+1개, 밥그릇·화장실 옆과 시끄러운 곳 피하기, 유리·도자기·스테인리스, 넓고 얕은 그릇 선호, 급수기와 그릇 사이 섭취량의 통계적 차이는 확인되지 않았고 개체별 선호는 있음, 이런 권고가 실제 섭취를 늘린다는 근거는 아직 부족)"
+    note: "급수기 효과는 개체 선호 수준으로만 본문에 씀"
+    source: "https://www.theveterinarynurse.com/content/clinical/moisture-matters-a-focus-on-feline-hydration"
+    checkedAt: "2026-12-05"
