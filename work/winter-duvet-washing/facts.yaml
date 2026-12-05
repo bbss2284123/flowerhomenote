@@ -1,0 +1,46 @@
+facts:
+  - id: F1
+    value: "삼성 BESPOKE AI 콤보 사용 설명서 세탁 코스 (표준 코스 최대 용량 표기용량 세탁 25.0kg/건조 18.0kg, 이불 코스는 이불·커버 등 침구류 세탁 또는 건조용으로 최대 용량 4.0kg, 이불은 크기에 상관없이 한 장씩 둥글게 말아서 세탁, 두 장 이상 세탁 시 불균형 원인)"
+    note: "이불 코스 4.0kg은 이 모델 기준 예시. 본문에서 내 세탁기 설명서 확인으로 안내"
+    source: "https://downloadcenter.samsung.com/content/PM/202504/20250429105851521/KO/OID85590_IB_T-PJT_WD90F-AD_7LCD_KO_250410/OID85590_IB_T-PJT_WD90F-AD_7LCD_KO_KO_c5_s7.html"
+    checkedAt: "2026-12-05"
+  - id: F2
+    value: "LG전자 고객지원, [LG 통돌이 세탁기 이물] 세탁물에 이물이 묻어 나와요 (이불 등 대형 빨래는 세탁통 안에서 순환이 어려워 먼지가 남을 수 있어 먼지를 턴 후 투입, 세탁통의 약 60% 정도 세탁물을 넣으면 유동이 좋아져 세탁 효율 향상, 적정 세제량, 헹굼 추가)"
+    source: "https://www.lge.co.kr/support/solutions-20152025094904"
+    checkedAt: "2026-12-05"
+  - id: F3
+    value: "LG전자 고객지원, [LG 드럼세탁기 이물] 세탁물에 세제가 묻어 나와요 (냉수 사용 시 세제가 완전히 녹지 않을 수 있음, 이불과 같은 부피가 큰 세탁물은 가루세제가 녹지 않고 남아 있을 수 있음)"
+    source: "https://www.lge.co.kr/support/solutions-1001128"
+    checkedAt: "2026-12-05"
+  - id: F4
+    value: "LG전자 고객지원, [LG 워시타워] 침구 털기 코스가 궁금해요 (침구 털기는 먼지 제거 코스로 건조 코스가 아님, 세탁이 끝난 침구류 건조는 이불 코스, 이불은 한 장씩, 침구류는 큰 이불 기준 드럼의 절반만)"
+    source: "https://www.lge.co.kr/support/solutions-20153837486738"
+    checkedAt: "2026-12-05"
+  - id: F5
+    value: "헬스조선 2023-11-12, 극세사 vs 솜 vs 구스… '이불 소재별' 세탁법 (극세사는 30도 정도 미지근한 물에 액상 세제, 먼지가 잘 붙고 열에 약함, 가루 세제는 찌꺼기 남을 수 있어 충분히 녹여 사용. 목화솜은 물세탁 시 뭉쳐 굳을 수 있어 일광 소독 후 털기, 양모솜은 물세탁 시 보온성 저하로 드라이클리닝 권장, 폴리에스터·기능성 섬유 이불은 물세탁 가능하나 고온 피하고 액상 중성세제. 구스 이불은 미지근한 물에 중성세제로 섬세 코스 물세탁, 섬유유연제 피함, 펼쳐 두드리기, 잦은 물세탁은 유분이 빠져 보온성 저하, 드라이클리닝 하지 않음)"
+    note: "언론 기사 기준. 본문에서 라벨 우선으로 안내"
+    source: "https://m.health.chosun.com/svc/news_view.html?contid=2023110901928"
+    checkedAt: "2026-12-05"
+  - id: F6
+    value: "한국소비자원 스마트컨슈머, 롱패딩 시험·평가 결과와 세탁·보관 안내 (다운 제품 물세탁, 그늘에서 완전히 건조, 세탁 후 뭉친 우모는 가볍게 두드려 펴기)"
+    note: "패딩 기준 안내라 본문에서 이불은 라벨 우선으로 표시"
+    source: "https://www.kca.go.kr/smartconsumer/sub.do?menukey=7714&mode=view&no=1002872348"
+    checkedAt: "2026-12-05"
+  - id: F7
+    value: "한국소비자원 2025-12-09 보도자료 붙임3, 구스 다운 패딩 선택 및 관리 가이드 (다운 제품은 통풍이 잘되고 습도가 낮은 곳에 보관, 작게 접어 두거나 비닐·압축팩처럼 통풍이 되지 않는 곳에 보관하면 복원력과 보온성이 떨어질 수 있음)"
+    source: "https://www.consumer.go.kr/user/ftc/consumer/scCmmUtil/80/userFileInfoDownload.do?fileDetailSn=03&fileGroupNo=000224848&funcType=colctInfoFunction"
+    checkedAt: "2026-12-05"
+  - id: F8
+    value: "세계일보 2026-03-10, 질병관리청 침구 세탁 권장 (침구류는 일주일에 한 번씩 55℃ 이상의 물로 세탁, 집먼지진드기 관리 기본 수칙, 세탁 후 완전히 건조, 햇볕이나 건조기)"
+    note: "질병관리청 안내를 전한 기사"
+    source: "https://n.news.naver.com/article/022/0004111542"
+    checkedAt: "2026-12-05"
+  - id: F9
+    value: "양산부산대학교병원 건강정보 리플릿, 알레르기 환경관리(집먼지 진드기) (20~25도·습도 70~80%에서 잘 자람, 베개와 침구는 매주 섭씨 55도 이상으로 세탁, 습도 50% 이하 유지)"
+    source: "https://www.pnuyh.or.kr/pnuyh/health/leaflet.do?mode=view&articleNo=19079"
+    checkedAt: "2026-12-05"
+  - id: F10
+    value: "아미다운 FAQ, 구스 이불은 관리가 어렵지 않나요? (건조기 저온 이불털기 기능은 사용 가능, 고온 건조 기능은 사용하지 말 것, 1~2년에 한 번 필요할 때 10kg 이상 세탁기 울코스·중성세제 물세탁, 평소엔 커버만 자주 세탁)"
+    note: "구스 침구 브랜드 자체 안내(건조기 저온 사용 FAQ에만 인용)"
+    source: "https://amidown.co.kr/article/amidown-faq/14/19/"
+    checkedAt: "2026-12-05"
