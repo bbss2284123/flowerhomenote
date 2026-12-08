@@ -1,0 +1,33 @@
+facts:
+  - id: F1
+    value: "농촌진흥청 공식블로그 2024-03-29, 봄이 준 선물 '새싹채소', 키우는 재미에 먹는 즐거움까지! (새싹채소는 싹이 튼 후 1~3개 잎의 어린 싹, 종류별 맛: 브로콜리 순한맛·무순 매운맛·알팔파 순한맛·메밀 달고 비린 맛·보리 약간 단맛·완두 단맛, 브로콜리·다채 싹은 초록·적양배추 싹은 붉은빛, 잎이 여려 큰 용기에 물을 받아 살살 흔들어 씻고 채반에 물기 털기, 남은 새싹은 비닐 팩에 담아 냉장, 시판 채소 씨앗은 살균제 처리된 경우가 많아 새싹채소는 처리되지 않은 씨앗 구입, 유리병은 씻어 끓는 물로 소독, 20℃ 물에 무순 씨앗 2스푼 6~8시간 불리기, 2~3배 불어남, 매쉬망 씌워 하루 1~2번 물 주고 기울여 물만 따라내기, 처음에는 서늘한 곳에서 기르다 2~3일 이후 햇빛에 두면 연노란색에서 초록색, 5~10일 지나 5~10cm 자라면 수확)"
+    source: "https://m.blog.naver.com/rda2448/223398181165"
+    checkedAt: "2026-12-08"
+  - id: F2
+    value: "농촌진흥청 농사로TV 2021-05-04, 채소계의 슈퍼스타, 새싹채소 기르기 - 씨앗 기르는 방법 (뿌린 씨앗은 1~3일 정도 지나면 싹이 트기 시작, 뚜껑이 없는 용기는 쉽게 말라 수시로 수분 보충, 싹이 나고 뿌리가 나오면 뿌리만 물에 닿게, 약 7일 뒤 수확, 가위로 자르거나 뿌리째 뽑기, 보관은 지퍼백 등에 담아 냉장)"
+    source: "https://www.youtube.com/watch?v=IAPSYzAOG-c"
+    checkedAt: "2026-12-08"
+  - id: F3
+    value: "중앙일보 더오래, 겨울철 실내서 새싹 채소 키워 먹기 (씨앗을 물에 불린 뒤 재배 용기에 채반을 걸치고 채반에 직접 닿지 않을 만큼만 물, 대부분 새싹채소 씨앗은 일반 실내조명 정도에서도 발아, 영상 20도 넘는 실내에서도 춥지 않은 곳, 물은 매일 갈기, 물이 씨앗에 직접 닿으면 발아가 안 됨, 발아 초기 뚜껑을 덮어 수분 유지하고 하루 몇 번 열어 환기, 환기가 안 되면 곰팡이, 6일쯤 무순은 10cm 이상 자라 잘라 먹을 정도)"
+    source: "https://www.joongang.co.kr/article/23963154"
+    checkedAt: "2026-12-08"
+  - id: F4
+    value: "식품의약품안전처 어린이·사회복지급식관리지원센터(울산남구) 2026-06-01, 식중독 주의 정보 알림: 병원성대장균 (오염경로에 새싹채소 포함, 예방법: 흐르는 물에 3회 이상 세척, 조리도구 열탕 또는 염소 소독, 용도별 조리도구 구분)"
+    source: "https://dietary4u.mfds.go.kr/board.es?mid=gb0501000000&bid=GB07&tag=&act=view&list_no=139924"
+    checkedAt: "2026-12-08"
+  - id: F5
+    value: "Health Canada, Food safety tips for sprouts (sprouts can be contaminated with E. coli and Salmonella; thoroughly cook sprouts, don't eat raw or undercooked sprouts; children, older adults, pregnant women and people with weakened immune systems should take extra precautions; rinse sprouts in cool running water before cooking; refrigerate; throw away sprouts that have lost crispness, look dark or smell musty; wash utensils with warm soapy water; wash hands at least 20 seconds)"
+    source: "https://www.canada.ca/en/health-canada/services/food-safety-fruits-vegetables/sprouts.html"
+    checkedAt: "2026-12-08"
+  - id: F6
+    value: "헬스조선 2023-04-05, 의외로 세균 바글바글한 채소 (콩나물·숙주 같은 싹 틔운 채소와 샐러드용 새싹채소는 따뜻하고 습한 환경에서 자라 식중독균에 잘 오염됨)"
+    source: "https://m.health.chosun.com/svc/news_view.html?contid=2023040502000"
+    checkedAt: "2026-12-08"
+  - id: F7
+    value: "Farmer You, Microgreen Problems and How to Fix Them: Mold vs. Root Hairs (root hairs are fine bright white fuzz on roots only, collapse and nearly vanish when misted; brassicas such as broccoli, radish, cabbage produce lots of them; mold is grayish cobweb-like fuzz on seeds or stems with musty smell; if mold, toss the tray, clean plate and cover, water less, add airflow, sow less thickly; leggy stems mean not enough light)"
+    source: "https://www.farmeryou.com/post/microgreen-problems-troubleshooting"
+    checkedAt: "2026-12-08"
+  - id: F8
+    value: "Microgreens World, Microgreens mold or root hairs? Three checks at the tray (root hairs look like a soft white halo hugging each root and are normal per Purdue Extension home-grower guide; mold is gray or dirty white, spidery like a cobweb, on seeds, mix or stems; mist test: root hairs flatten, mold holds; root hairs stay an even halo, mold spreads from a spot)"
+    source: "https://microgreensworld.com/microgreens-mold-or-root-hairs/"
+    checkedAt: "2026-12-08"
