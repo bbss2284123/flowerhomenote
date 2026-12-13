@@ -9,9 +9,9 @@
   "scripts": {
     "dev": "tsx scripts/thumbnails.ts && astro dev",
     "thumbnails": "tsx scripts/thumbnails.ts",
-    "build": "tsx scripts/thumbnails.ts && astro build && pagefind --site dist && tsx scripts/check-html.ts",
+    "build": "node scripts/decode-images.mjs && tsx scripts/thumbnails.ts && astro build && pagefind --site dist && tsx scripts/check-html.ts",
     "preview": "astro preview",
-    "check": "tsx scripts/thumbnails.ts && tsx --test scripts/content-check.test.ts scripts/publish-due.test.ts scripts/thumbnails.test.ts && tsx scripts/check-content.ts",
+    "check": "node scripts/decode-images.mjs && tsx scripts/thumbnails.ts && tsx --test scripts/content-check.test.ts scripts/publish-due.test.ts scripts/thumbnails.test.ts && tsx scripts/check-content.ts",
     "test": "npm run check"
   },
   "dependencies": {
