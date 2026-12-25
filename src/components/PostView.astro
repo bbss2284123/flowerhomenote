@@ -36,6 +36,7 @@ const quickLabel = post.data.template === "B"
     : post.data.template === "D"
       ? "이번 달 핵심 체크"
       : "한눈에 보는 핵심 요약";
+const needsBleachWarning = post.data.template === "B" && /(표백제|락스)/.test(`${post.data.title} ${post.data.quickAnswer} ${post.body ?? ""}`);
 const jsonLd = [
   {
     "@context": "https://schema.org",
@@ -90,10 +91,6 @@ const hero = post.data.images.find((image) => image.path === post.data.heroImage
       <span class="card-media">
         <img src={`/thumb/posts/${post.id}/card.webp`} alt={hero?.alt ?? ""} width="1200" height="675" />
         <span class="card-overlay" aria-hidden="true">
-          <span class="thumb-chip">
-            <img src={`/icons/${post.data.category}.svg`} alt="" width="18" height="18" />
-            {category?.name}
-          </span>
           <strong>{post.data.thumbTitle || post.data.title}</strong>
         </span>
       </span>
@@ -104,7 +101,7 @@ const hero = post.data.images.find((image) => image.path === post.data.heroImage
       <p>{post.data.quickAnswer}</p>
     </section>
     {post.data.species_scientific_name && <p class="meta-line">학명 {post.data.species_scientific_name}</p>}
-    {post.data.template === "B" && (
+    {needsBleachWarning && (
       <aside class="callout callout-danger">
         <strong>섞지 않습니다</strong>
         <p>표백제(락스)는 식초, 암모니아, 다른 세정제와 섞지 않습니다. 제품 라벨과 환기를 먼저 봅니다.</p>
