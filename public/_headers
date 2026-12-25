@@ -13,3 +13,15 @@ https://flowerhomenote.pages.dev/*
 
 https://:version.flowerhomenote.pages.dev/*
   X-Robots-Tag: noindex
+
+/icons/*
+  Cache-Control: public, max-age=604800
+
+/images/*
+  Cache-Control: public, max-age=604800
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
