@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """블로그 이미지 제작 도구 (무료, Pillow만 사용).
 
-독자는 글보다 이미지를 먼저 본다. 그래서 한 장에 정보 하나, 핵심 숫자 크게,
-모바일(약 390px)에서 읽히는 크기를 기준으로 만든다.
+2026-12-26 새 기준: 이미지 안 글자는 적게, 남은 글자는 크게.
+한 장에 제목 1줄 + 핵심 숫자 1개 + 짧은 보조 1줄까지만 넣는다.
+표 형태(rows)는 최대 3행. 자세한 설명은 이미지가 아니라 본문 글에 쓴다.
 
 사용법:
   python3 scripts/make-image.py spec.json [--b64 image-sources/posts/<이름>.webp.b64]
@@ -11,16 +12,16 @@ spec.json 예시:
   {
     "blog": "ganeungilnote",          // ganeungilnote | lifesecondnote | flowerhomenote
     "kind": "hero",                    // hero(1200x675) | card(1200x820)
-    "kicker": "축제·행사 · 서울 광진구",
-    "title": "12월 24일~27일\\n매일 14시~21시",
-    "subtitle": "뚝섬한강공원 · 입장 무료",
-    "rows": [["주차 3시간", "4,000원"], ["자양역", "도보"]],
+    "title": "평창송어축제",            // 1줄만, 12자 안팎
+    "number": "1월 8일 개막",          // 핵심 숫자 1개, 가장 크게
+    "subtitle": "얼음낚시 25,000원",    // 짧은 보조 1줄만
     "out": "public/images/posts/xxx-summary.webp"
   }
+  표가 필요하면 number 대신 "rows": [["주차 3시간", "4,000원"]] (최대 3행)
 
 규칙:
-- 제목은 최대 2줄, 한 줄 14자 안팎. 길면 글자를 줄이지 말고 문구를 줄인다.
-- rows는 최대 4개. 값(숫자)이 라벨보다 크게 나온다.
+- 제목·보조는 각 1줄. 줄바꿈이 들어오면 첫 줄만 쓰고 경고를 출력한다.
+- rows는 최대 3행. 넘으면 잘라내고 경고를 출력한다. 나머지는 본문 표로 옮긴다.
 - 글자는 안전 여백(좌우 72px, 상하 48px) 안에만 둔다.
 - 결과는 WebP 1200px 이하, 200KB 이하로 맞춘다. 넘으면 품질을 낮춰 다시 저장한다.
 - AI 인물 사진·사진 같은 AI 이미지·가짜 캡처는 만들지 않는다. 도식·숫자 카드만 만든다.
@@ -33,9 +34,9 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 THEMES = {
-    "ganeungilnote": {"bg": "#fdf6e3", "ink": "#1d2b3a", "accent": "#123a5f", "sub": "#5a6b7a", "card": "#ffffff"},
-    "lifesecondnote": {"bg": "#f2f5ee", "ink": "#1e2b1e", "accent": "#1f5c38", "sub": "#5c6b5c", "card": "#ffffff"},
-    "flowerhomenote": {"bg": "#f4f7ec", "ink": "#26331f", "accent": "#3d6b35", "sub": "#66755c", "card": "#ffffff"},
+    "ganeungilnote": {"bg": "#fdf6e3", "ink": "#1d2b3a", "accent": "#123a5f", "sub": "#3d4f61", "card": "#ffffff"},
+    "lifesecondnote": {"bg": "#f2f5ee", "ink": "#1e2b1e", "accent": "#1f5c38", "sub": "#3f5240", "card": "#ffffff"},
+    "flowerhomenote": {"bg": "#f4f7ec", "ink": "#26331f", "accent": "#3d6b35", "sub": "#47563e", "card": "#ffffff"},
 }
 SIZES = {"hero": (1200, 675), "card": (1200, 820)}
 FONT_CANDIDATES = [
@@ -45,6 +46,7 @@ FONT_CANDIDATES = [
     "/usr/share/fonts/truetype/noto/NotoSansCJK-Bold.ttc",
 ]
 SAFE_X, SAFE_Y = 72, 48
+MAX_ROWS = 3
 
 
 def font(size):
@@ -54,11 +56,18 @@ def font(size):
     raise SystemExit("한글 폰트(Pretendard 또는 Noto Sans CJK KR)를 찾지 못했습니다.")
 
 
-def fit(draw, text, max_width, start, floor=44):
+def fit(draw, text, max_width, start, floor=48):
     size = start
     while size > floor and draw.textlength(text, font=font(size)) > max_width:
         size -= 4
     return font(size), size
+
+
+def one_line(text, field):
+    lines = [line.strip() for line in str(text).split("\n") if line.strip()]
+    if len(lines) > 1:
+        print(f"경고: {field}는 1줄만 넣습니다. 첫 줄만 사용: {lines[0]!r}", file=sys.stderr)
+    return lines[0] if lines else ""
 
 
 def render(spec):
@@ -67,40 +76,47 @@ def render(spec):
     img = Image.new("RGB", (width, height), theme["bg"])
     draw = ImageDraw.Draw(img)
     draw.rectangle([0, 0, width, 14], fill=theme["accent"])
-    x, y = SAFE_X, SAFE_Y + 14
+    x = SAFE_X
     max_w = width - SAFE_X * 2
 
-    if spec.get("kicker"):
-        f, _ = fit(draw, spec["kicker"], max_w, 40, 34)
-        draw.text((x, y), spec["kicker"], font=f, fill=theme["accent"])
-        y += 64
+    title = one_line(spec["title"], "title")
+    number = one_line(spec["number"], "number") if spec.get("number") else ""
+    subtitle = one_line(spec["subtitle"], "subtitle") if spec.get("subtitle") else ""
+    rows = spec.get("rows", [])
+    if len(rows) > MAX_ROWS:
+        print(f"경고: rows는 최대 {MAX_ROWS}행입니다. {len(rows) - MAX_ROWS}행을 잘랐습니다. 나머지는 본문 표로 옮기세요.", file=sys.stderr)
+        rows = rows[:MAX_ROWS]
 
-    for line in spec["title"].split("\n")[:2]:
-        f, size = fit(draw, line, max_w, 92)
-        draw.text((x, y), line, font=f, fill=theme["ink"])
-        y += int(size * 1.22)
-    y += 10
-
-    if spec.get("subtitle"):
-        f, size = fit(draw, spec["subtitle"], max_w, 48, 40)
-        draw.text((x, y), spec["subtitle"], font=f, fill=theme["sub"])
-        y += int(size * 1.5)
-
-    rows = spec.get("rows", [])[:4]
+    # 요소 높이를 먼저 재서 전체 블록을 세로 가운데에 둔다.
+    blocks = []  # (그리기 함수, 높이)
+    tf, tsize = fit(draw, title, max_w, 104, 64)
+    blocks.append((lambda y: draw.text((x, y), title, font=tf, fill=theme["ink"]), int(tsize * 1.25)))
+    if number:
+        nf, nsize = fit(draw, number, max_w, 168, 80)
+        blocks.append((lambda y: draw.text((x, y), number, font=nf, fill=theme["accent"]), int(nsize * 1.25)))
     if rows:
-        y += 16
-        avail = height - SAFE_Y - y
-        row_h = min(150, avail // len(rows))
+        row_h = 168 if len(rows) <= 2 else 148
         for label, value in rows:
-            draw.rounded_rectangle([x, y, width - SAFE_X, y + row_h - 16], radius=24,
-                                   fill=theme["card"], outline=theme["accent"], width=3)
-            lf, _ = fit(draw, label, max_w // 2, 44, 36)
-            draw.text((x + 32, y + (row_h - 16) // 2), label, font=lf, fill=theme["sub"], anchor="lm")
-            vf, vsize = fit(draw, value, max_w // 2, 68, 44)
-            vw = draw.textlength(value, font=vf)
-            draw.text((width - SAFE_X - 32 - vw, y + (row_h - 16) // 2),
-                      value, font=vf, fill=theme["accent"], anchor="lm")
-            y += row_h
+            def draw_row(y, label=label, value=value, row_h=row_h):
+                draw.rounded_rectangle([x, y, width - SAFE_X, y + row_h - 20], radius=28,
+                                       fill=theme["card"], outline=theme["accent"], width=4)
+                lf, _ = fit(draw, label, max_w // 2, 56, 44)
+                draw.text((x + 36, y + (row_h - 20) // 2), label, font=lf, fill=theme["sub"], anchor="lm")
+                vf, _ = fit(draw, value, max_w // 2, 88, 52)
+                vw = draw.textlength(value, font=vf)
+                draw.text((width - SAFE_X - 36 - vw, y + (row_h - 20) // 2),
+                          value, font=vf, fill=theme["accent"], anchor="lm")
+            blocks.append((draw_row, row_h))
+    if subtitle:
+        sf, ssize = fit(draw, subtitle, max_w, 58, 44)
+        blocks.append((lambda y: draw.text((x, y), subtitle, font=sf, fill=theme["sub"]), int(ssize * 1.4)))
+
+    gap = 28
+    total = sum(h for _, h in blocks) + gap * (len(blocks) - 1)
+    y = max(SAFE_Y + 14, (height - total) // 2)
+    for draw_fn, h in blocks:
+        draw_fn(y)
+        y += h + gap
     return img
 
 
