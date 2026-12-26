@@ -212,10 +212,11 @@ button, input { font: inherit; color: inherit; }
 .hero-figure .card-overlay strong { font-size: 46px; max-width: 14em; }
 .hero-figure .thumb-chip { min-height: 32px; font-size: 14px; padding: 0 12px 0 6px; }
 .hero-figure .thumb-chip img { width: 20px; height: 20px; }
-.card-body { padding: 12px 14px 16px; display: flex; flex-direction: column; gap: 4px; }
+.card-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .card-kicker { display: inline-flex; align-items: center; gap: 6px; font-size: 14.5px; font-weight: 800; }
 .card-kicker img { width: 16px; height: 16px; }
 .card-title {
+  margin: 0;
   font-size: 19px;
   font-weight: 800;
   line-height: 1.45;
@@ -344,7 +345,8 @@ button, input { font: inherit; color: inherit; }
   padding: 16px 18px;
   margin: 16px 0;
 }
-.answer-box { background: var(--sage); }
+.answer-box { background: var(--sage); border-left: 5px solid var(--brand); }
+.answer-box strong { color: var(--brand-hover); }
 .answer-box strong, .callout strong { display: block; margin-bottom: 4px; }
 .answer-box p, .callout p { margin: 0; }
 .callout-info { background: var(--sage); }
@@ -355,12 +357,13 @@ button, input { font: inherit; color: inherit; }
 .hero-figure figcaption, .shot figcaption { color: var(--muted); font-size: 16px; line-height: 1.6; margin-top: 8px; }
 .toc { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 14px 18px; }
 .toc ol { margin: 8px 0 0; padding-left: 1.2em; }
-.toc a { color: var(--brand); font-weight: 700; }
+.toc li { margin: 2px 0; }
+.toc a { color: var(--brand); font-weight: 700; display: block; padding: 5px 0; }
 .prose { font-size: 20px; line-height: 1.8; }
 .prose li { margin: 0.35em 0; }
 .answer-box, .callout, .toc { font-size: 19px; line-height: 1.75; }
-.prose h2 { font-size: 30px; line-height: 1.4; margin: 1.6em 0 0.4em; letter-spacing: -0.03em; }
-.prose h3 { font-size: 23px; margin: 1.3em 0 0.3em; }
+.prose h2 { font-size: 30px; line-height: 1.4; margin: 1.6em 0 0.4em; letter-spacing: -0.03em; border-left: 5px solid var(--accent); padding-left: 12px; scroll-margin-top: 96px; }
+.prose h3 { font-size: 23px; margin: 1.3em 0 0.3em; color: var(--brand-hover); scroll-margin-top: 96px; }
 .prose p { margin: 0.7em 0; }
 .prose ul, .prose ol { padding-left: 1.2em; }
 .prose a { color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
@@ -369,6 +372,14 @@ table { width: 100%; border-collapse: collapse; background: #fff; font-size: 18p
 th, td { border-bottom: 1px solid var(--border); text-align: left; padding: 10px 12px; vertical-align: top; }
 th { background: var(--sage); }
 .sources, .image-log, .related, .prevnext { margin-top: 28px; }
+.sources { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px 10px; }
+.sources h2, .related h2 { margin: 0 0 10px; font-size: 23px; letter-spacing: -0.03em; }
+.sources ul { margin: 0; padding-left: 1.15em; font-size: 16.5px; line-height: 1.7; }
+.sources li { margin: 0.55em 0; }
+.sources a { color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.sources li span { color: var(--muted); font-size: 0.92em; white-space: nowrap; }
+.prose li:has(> input[type="checkbox"]) { list-style: none; margin-left: -1.2em; }
+.prose li > input[type="checkbox"] { width: 20px; height: 20px; margin-right: 8px; vertical-align: -3px; accent-color: var(--brand); }
 .sources a, .image-log li { overflow-wrap: anywhere; }
 .shot { margin: 18px 0; }
 .shot-stage { position: relative; }
@@ -451,8 +462,16 @@ dialog ol { padding-left: 1.2em; }
   .hero-photo { display: none; }
   .hero-copy { padding: 24px 20px; }
   .hero-copy h1 { font-size: 26px; }
-  .pills { grid-template-columns: 1fr 1fr; }
-  .cards { grid-template-columns: 1fr; }
+  .pills { display: flex; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+  .pills::-webkit-scrollbar { display: none; }
+  .pill { flex: 0 0 auto; min-height: 56px; }
+  .pill img { width: 28px; height: 28px; }
+  .cards { grid-template-columns: 1fr; gap: 12px; }
+  .card { flex-direction: row; }
+  .card .card-media { flex: 0 0 132px; aspect-ratio: auto; align-self: stretch; }
+  .card-body { padding: 12px 14px; justify-content: center; }
+  .card-kicker { font-size: 13.5px; }
+  .answer-box, .callout { padding: 14px 16px; }
   .card-overlay h3,
   .card-overlay strong { font-size: 32px; }
   .hero-figure .card-overlay h3,
@@ -467,7 +486,8 @@ dialog ol { padding-left: 1.2em; }
 @media (max-width: 700px) {
   table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   table, tbody, tr, td { display: block; width: 100%; }
-  tr { margin-bottom: 12px; background: #fff; border: 1px solid var(--border); border-radius: 12px; }
-  td { border: 0; border-top: 1px solid var(--border); }
-  td::before { content: attr(data-label); display: block; font-weight: 800; color: var(--brand); }
+  tr { margin-bottom: 12px; padding: 4px 0; background: #fff; border: 1px solid var(--border); border-radius: 12px; }
+  td { border: 0; border-top: 1px solid var(--border); padding: 8px 14px; }
+  td:first-child { border-top: 0; font-weight: 800; font-size: 17.5px; }
+  td::before { content: attr(data-label); display: block; font-size: 13.5px; font-weight: 800; color: var(--brand); }
 }

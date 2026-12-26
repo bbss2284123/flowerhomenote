@@ -100,19 +100,16 @@ const hero = post.data.images.find((image) => image.path === post.data.heroImage
       {post.data.draft && <span class="draft-flag">초안 · 발행되지 않음 · 검증된 관리법이 아닙니다</span>}
     </div>
     <h1>{post.data.title}</h1>
-    <figure class="hero-figure">
-      <span class="card-media">
-        <img src={`/thumb/posts/${post.id}/card.webp`} alt={hero?.alt ?? ""} width="1200" height="675" />
-        <span class="card-overlay" aria-hidden="true">
-          <strong>{post.data.thumbTitle || post.data.title}</strong>
-        </span>
-      </span>
-      {hero?.caption && <figcaption>{hero.caption}</figcaption>}
-    </figure>
     <section class="answer-box">
       <strong>{quickLabel}</strong>
       <p>{post.data.quickAnswer}</p>
     </section>
+    <figure class="hero-figure">
+      <span class="card-media">
+        <img src={`/thumb/posts/${post.id}/card.webp`} alt={hero?.alt ?? ""} width="1200" height="675" />
+      </span>
+      {hero?.caption && <figcaption>{hero.caption}</figcaption>}
+    </figure>
     {post.data.species_scientific_name && <p class="meta-line">학명 {post.data.species_scientific_name}</p>}
     {needsBleachWarning && (
       <aside class="callout callout-danger">
